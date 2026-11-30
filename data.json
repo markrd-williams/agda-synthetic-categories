@@ -1,5 +1,5 @@
 {
-  "lastUpdate": 1795984358900,
+  "lastUpdate": 1796050712895,
   "repoUrl": "https://github.com/markrd-williams/agda-synthetic-categories",
   "entries": {
     "Benchmark": [
@@ -203,6 +203,40 @@
           {
             "name": "total_memory_in_use",
             "value": 2575,
+            "unit": "MiB"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "fredrbak@gmail.com",
+            "name": "Fredrik Bakke",
+            "username": "fredrik-bakke"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "a55212d424449220701448a01ea1f17088056e5b",
+          "message": "Some minor lemmas about initial objects (#386)",
+          "timestamp": "2026-11-30T15:23:16+01:00",
+          "tree_id": "7496b48c5ab4786259a516265d0c581b1a6a4534",
+          "url": "https://github.com/markrd-williams/agda-synthetic-categories/commit/a55212d424449220701448a01ea1f17088056e5b"
+        },
+        "date": 1796050712894,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Total",
+            "value": 140.43,
+            "unit": "s"
+          },
+          {
+            "name": "total_memory_in_use",
+            "value": 2894,
             "unit": "MiB"
           }
         ]
