@@ -17,9 +17,6 @@ open import Modalities.ReflectiveSubuniverses
 open import Modalities.GlobalReflectiveSubuniverses
 open import Modalities.Instances.Localisation
 open import Modalities.ModalEquivalences
-open import Modalities.ConnectedMaps
-open import Foundations.CanonicalPullbacks
-open import Axioms.UF
 }
 }
 
@@ -31,9 +28,9 @@ open import Axioms.UF
 
 \p{
 Given a [subuniverse](stt-003Z) #{S}, we define a large accessible reflective
-subuniverse containing it, by localising at all #{S}-equivalences.
-This is a maximal such extension in the sense that all reflective subuniverses
-containing #{S} are contained within it.
+subuniverse containing it, by localising at all #{S}-equivalences. This is a
+maximal such extension in the sense that all reflective subuniverses containing
+#{S} are contained within it.
 }
 
 \agda{
@@ -57,8 +54,7 @@ module FreeAccessible {𝓤 𝓥} (S : SubU 𝓤 𝓥) where
     → (∀ (X : Type 𝓤) → X ∈ S → X ∈ K)
     → ∀ (X : Type 𝓤)  → X ∈ U.S → X ∈ K
   Free-contains-all-reflective K K-is-reflective S≤K X X∈U
-    = in-SubU←η-retraction
-        (K.reflector X)
+    = K.in-SubU←η-retraction
         (g , happly (is-equiv.ε (X∈U (X , K.○ X , K.η , η-is-S-equiv)) id))
     where
       module K = is-reflective K-is-reflective
@@ -73,9 +69,10 @@ module FreeAccessible {𝓤 𝓥} (S : SubU 𝓤 𝓥) where
 }
 
 \p{
-If #{S} is already reflective, then the reflectors of #{S} and of the free accessible extension
-agree on small types, making this the canonical extension of #{S}.
-This completes \citet{Remark 2.30}{RSS20}, leaves the question of agreement unresolved.
+If #{S} is already reflective, then the reflectors of #{S} and of the free
+accessible extension agree on small types, making this the canonical extension
+of #{S}. This completes \citet{Remark 2.30}{RSS20}, which leaves the question of
+agreement on small types unresolved.
 }
 
 \agda{
