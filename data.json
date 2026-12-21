@@ -1,5 +1,5 @@
 {
-  "lastUpdate": 1796050712895,
+  "lastUpdate": 1797811275634,
   "repoUrl": "https://github.com/markrd-williams/agda-synthetic-categories",
   "entries": {
     "Benchmark": [
@@ -237,6 +237,40 @@
           {
             "name": "total_memory_in_use",
             "value": 2894,
+            "unit": "MiB"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "fredrbak@gmail.com",
+            "name": "Fredrik Bakke",
+            "username": "fredrik-bakke"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "0615759cd5ebea774fb8daa80f1d71a627a3eded",
+          "message": "Fix the definition of free algebraic injectives (#407)\n\nThis PR pulls out the fixes for the non-indexed free algebraic\ninjectives from Ulrik's PR #361. Resolves #358.\n\n---------\n\nCo-authored-by: Ulrik Buchholtz <ulrikbuchholtz@gmail.com>",
+          "timestamp": "2026-12-18T14:30:10Z",
+          "tree_id": "5f5555a1545d5276cca56204f50fa118ff4eb647",
+          "url": "https://github.com/markrd-williams/agda-synthetic-categories/commit/0615759cd5ebea774fb8daa80f1d71a627a3eded"
+        },
+        "date": 1797811275633,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Total",
+            "value": 101.22,
+            "unit": "s"
+          },
+          {
+            "name": "total_memory_in_use",
+            "value": 1830,
             "unit": "MiB"
           }
         ]
