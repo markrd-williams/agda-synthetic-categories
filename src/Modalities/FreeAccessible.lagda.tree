@@ -102,3 +102,4 @@ module _
       fg : f ∘ g ~ id
       fg = FS.▹η.bwd (happly (is-equiv.ε (η-is-FS-equiv FS.○-in-SubU) FS.η))
 }
+}
